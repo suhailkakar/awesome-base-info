@@ -322,6 +322,10 @@ and more.
   services platform connecting the people, businesses, and data of today with
   the Web3 world of tomorrow.
 
+- **[Chartscout](https://Chartscout.io/)**: Real-Time Detection. Scans 1,000+ pairs 
+  across 4 exchanges 24/7. 
+  Detects patterns instantly and alerts you in under 20 seconds. 
+        
 - **[Cielo](https://app.cielo.finance)**: The most powerful onchain wallet
   tracking platform. Retail, degens, investors, and onchain researchers all use
   Cielo to better understand the blockchain. Track up to 250 wallets for free.
